@@ -1,0 +1,1 @@
+* Issue spawning ROS 2 controllers for a paused Gazebo simulation ([https://github.com/ros-controls/gz_ros2_control/issues/421](https://github.com/ros-controls/gz_ros2_control/issues/421)
